@@ -19,7 +19,7 @@
     "prepack": "vp pack"
   },
   "dependencies": {
-    "figlet": "^1.13.2"
+    "figlet": "^1.13.3"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
